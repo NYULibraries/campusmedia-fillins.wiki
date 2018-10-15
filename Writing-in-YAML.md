@@ -1,7 +1,8 @@
-## Writing in YAML
+# Writing in YAML
  YAML is a data creation language that is often used for configuration files. It uses whitespace (spaces and line breaks) in order to define the organization of information.
  To inspect the validity of your YAML before publishing, use an online tool such as [YAML Validator](https://codebeautify.org/yaml-validator) or [YAML Lint](http://www.yamllint.com/)
- **Key-value pairs**
+
+## Key-value pairs
 Key value pairs can be thought of as a dictionary: every key (word) corresponds to a value (definition).
  ```yaml
 key: value 1
