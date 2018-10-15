@@ -10,23 +10,30 @@ key2: value 2
 key 3: value 3 # keys can have spaces
 12345: value 4 # keys can also be numbers
 ```
- **Keys and whitespace**
- It may help to think of yaml like a series of nested bullet-points:
+
+## Keys and whitespace
+
+ It may help to think of YAML documents like a series of nested bullet-points:
  * Top-level information here
   * sub-point 1
     * sub-sub-point
   * sub-point 2
 * Another top-level piece of information
- Similarly, data in YAML files is nested to indicate a hierarcy.
+
+ Similarly, data in YAML files is nested to indicate a hierarchy.
+
  ```yaml
-'412':
+412:
   address: 19 University Place, New York, NY
   location: 19 University Place
   help:
     text: Silver Center Office, 100 Washington Square East, Room LL7A
     phone: +1 212 998 2655
 ```
- **Multi-line values:** (for use with Markdown especially)
+
+## Multi-line values
+**(for use with Markdown especially)**
+
 ```yaml
 body: |
   I can write arbitrary text here:
